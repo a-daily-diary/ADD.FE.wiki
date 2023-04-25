@@ -6,8 +6,7 @@ Gitmoji [close] #issue_number - "commit message"
 Body(optional)
 ```
 
-### Description
-#### 제목
+#### Commit Message Title
 - [Gitmoji](https://gitmoji.dev/)를 이용한 가독성 높은 커밋 메시지를 작성합니다.
 
 아이콘 | 코드 | 설명 | 원문
@@ -53,7 +52,7 @@ Body(optional)
 - 이슈 번호를 작성합니다.
 - 커밋 메시지를 간결하게 작성합니다.
 
-#### 본문(선택사항)
+#### Commit Message Body(optional)
 - 작업에 대한 상세한 설명을 작성합니다.
 
 ## Issue Convention
